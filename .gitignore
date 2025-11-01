@@ -1,0 +1,103 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+pip-wheel-metadata/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.env
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+logs.json
+
+# ML Models (не коммитим большие файлы моделей)
+models/
+*.pkl
+*.joblib
+*.h5
+*.keras
+*.model
+
+# Data (не коммитим данные)
+data/
+*.csv
+*.json
+*.parquet
+*.feather
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# Testing
+.coverage
+.pytest_cache
+htmlcov/
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# MacOS
+*.DS_Store
+
+# Windows
+[Tt]humbs.db
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/settings.json
+.vscode/launch.json
+
+# MLflow
+mlruns/
+
+# Docker
+docker-compose.override.yml
+
+# Temporary files
+tmp/
+temp/
