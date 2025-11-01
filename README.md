@@ -8,7 +8,7 @@
 
 ```bash
 # 1. Клонируем и настраиваем
-git clone <your-repo-url>
+git clone git@github.com:speculum-factorem/bizscore-pro-ml.git
 cd bizscore-pro-ml
 
 # 2. Создаем виртуальное окружение
