@@ -13,14 +13,14 @@ import pandas as pd
 import numpy as np
 
 def main():
-    print("🎯 Training BizScore Pro ML Model...")
+    print("Training BizScore Pro ML Model...")
     
     # Создаем сервис и обучаем модель
     service = ScoringService()
     service.load_model()
     
-    print("✅ Model training completed!")
-    print(f"📊 Model info: {service.get_model_info()}")
+    print("Model training completed!")
+    print(f"Model info: {service.get_model_info()}")
 
 if __name__ == "__main__":
     main()

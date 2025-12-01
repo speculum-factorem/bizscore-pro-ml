@@ -32,12 +32,12 @@ scoring_service = ScoringService()
 @app.on_event("startup")
 async def startup_event():
     """Инициализация при запуске"""
-    logger.info("🚀 Starting BizScore Pro ML Service...")
+    logger.info("Starting BizScore Pro ML Service...")
     try:
         scoring_service.load_model()
-        logger.info("✅ Model loaded successfully")
+        logger.info("Model loaded successfully")
     except Exception as e:
-        logger.error(f"❌ Failed to load model: {e}")
+        logger.error(f"Failed to load model: {e}")
 
 @app.get("/", response_model=HealthCheck)
 async def root():

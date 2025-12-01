@@ -83,9 +83,9 @@ class ScoringService:
         
     def load_model(self):
         """Загрузка упрощенной модели"""
-        print("🔄 Loading simplified scoring model...")
+        print("Loading simplified scoring model...")
         self.model = BusinessScoringModel()
-        print("✅ Model loaded successfully")
+        print("Model loaded successfully")
     
     def predict(self, application_data):
         """Предсказание для одной заявки"""

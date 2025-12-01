@@ -21,12 +21,12 @@ def main():
     
     args = parser.parse_args()
     
-    print("🚀 Starting BizScore Pro ML Service...")
-    print(f"📡 Host: {args.host}")
-    print(f"🔌 Port: {args.port}")
-    print(f"🔄 Reload: {args.reload}")
-    print(f"👥 Workers: {args.workers}")
-    print("📚 API Documentation: http://localhost:8000/docs")
+    print("Starting BizScore Pro ML Service...")
+    print(f"Host: {args.host}")
+    print(f"Port: {args.port}")
+    print(f"Reload: {args.reload}")
+    print(f"Workers: {args.workers}")
+    print("API Documentation: http://localhost:8000/docs")
     print("-" * 50)
     
     uvicorn.run(

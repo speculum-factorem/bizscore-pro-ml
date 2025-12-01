@@ -23,7 +23,7 @@ training_service = TrainingService()
 
 @router.get("/", response_model=HealthCheck)
 async def root():
-    """Health check endpoint"""
+    """Проверка работоспособности сервиса"""
     return {
         "status": "healthy",
         "service": "BizScore Pro ML", 
@@ -32,7 +32,7 @@ async def root():
 
 @router.get("/health")
 async def health_check():
-    """Detailed health check"""
+    """Детальная проверка работоспособности"""
     model_health = scoring_service.model is not None and scoring_service.model.is_trained
     
     return {

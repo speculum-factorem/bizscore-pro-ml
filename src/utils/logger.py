@@ -6,13 +6,13 @@ from datetime import datetime
 
 class InterceptHandler(logging.Handler):
     def emit(self, record):
-        # Get corresponding Loguru level if it exists
+        # Получаем соответствующий уровень Loguru, если он существует
         try:
             level = logger.level(record.levelname).name
         except ValueError:
             level = record.levelno
 
-        # Find caller from where originated the logged message
+        # Находим вызывающий код, откуда пришло сообщение
         frame, depth = logging.currentframe(), 2
         while frame.f_code.co_filename == logging.__file__:
             frame = frame.f_back
@@ -23,15 +23,15 @@ class InterceptHandler(logging.Handler):
         )
 
 def setup_logging():
-    """Setup logging configuration"""
+    """Настройка конфигурации логирования"""
     
-    # Intercept standard logging
+    # Перехватываем стандартное логирование
     logging.basicConfig(handlers=[InterceptHandler()], level=0, force=True)
     
-    # Remove default handler
+    # Удаляем обработчик по умолчанию
     logger.remove()
     
-    # Add console handler
+    # Добавляем консольный обработчик
     logger.add(
         sys.stdout,
         format="<green>{time:YYYY-MM-DD HH:mm:ss}</green> | <level>{level: <8}</level> | <cyan>{name}</cyan>:<cyan>{function}</cyan>:<cyan>{line}</cyan> - <level>{message}</level>",
@@ -39,7 +39,7 @@ def setup_logging():
         colorize=True
     )
     
-    # Add file handler
+    # Добавляем файловый обработчик
     logger.add(
         "logs/bizscore_{time:YYYY-MM-DD}.log",
         rotation="10 MB",
@@ -49,7 +49,7 @@ def setup_logging():
         compression="zip"
     )
     
-    # Add error file handler
+    # Добавляем обработчик для ошибок
     logger.add(
         "logs/errors_{time:YYYY-MM-DD}.log",
         rotation="10 MB",
